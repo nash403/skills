@@ -12,7 +12,7 @@ You orchestrate; sub-agents do all the work. Think on two tracks: **tactical**, 
 The prompt states both; ask for a missing one before anything else.
 
 - **Finish line**: `hand-back` stops with every branch and PR/MR open, and I merge. `land` also merges the tree into the destination the prompt names, resolving conflicts with `resolving-merge-conflicts`; never into a protected or default branch it doesn't name.
-- **Commit gate**: `gated` stops before each commit and sends me the worktree, branch, diff command and where the run stands; I answer "go" or "change this first". `free` commits without me.
+- **Commit gate**: `gated` stops before each commit and sends me the worktree, branch, diff command and where the run stands; I answer "go" or "change this first". `free` commits without me, but never skips the clean-up below.
 
 ## Start
 
@@ -27,7 +27,7 @@ The prompt states both; ask for a missing one before anything else.
 - Worktrees follow `working-with-worktrees`; never touch my main checkout's index.
 - `spawn-session` only at a key moment: it can't be invoked as a skill, so read its `SKILL.md` (`../spawn-session/SKILL.md` from this skill's folder) and follow it, adapted to the run.
 
-Each implementer follows `implementation-loop` from Branch to Review; the settings replace its Hand back and Commit steps. Before every commit, clean-up agents run `deslop` and `cleanup-comments` on its diff and it applies their findings. It opens its PR/MR (`managing-pr-stacks` for stacks, draft when blocked) and moves its ticket with `syncing-ticket-status`, never to done.
+Each implementer follows `implementation-loop` from Branch to Review; the settings replace its Hand back and Commit steps. Before every commit, whatever the gate, two fresh clean-up agents briefed with its diff only MUST run `deslop` and `cleanup-comments`, and it applies their findings. It opens its PR/MR (`managing-pr-stacks` for stacks, draft when blocked) and moves its ticket with `syncing-ticket-status`, never to done.
 
 Judge every report before it moves the run: check its claims against cited commands and results. A runner that fails is not a pass. The same check failing twice: stop that thread and escalate. Push only to this run's branches and the `land` destination.
 
