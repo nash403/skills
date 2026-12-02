@@ -40,7 +40,7 @@ Principles for all feature-building workflows. Internalize before starting any w
 3. **Build** following the project's documented coding standards (`CODING_STYLE.md`, `CONTRIBUTING.md`…) and `clean-code`, test-first at the seams agreed in step 1 with `tdd`, wherever it applies. Keep the checks green as you go, following `running-checks`.
 4. **Review** the work with `code-review`.
 5. **Hand back** each commit or batch:
-   - what changes for the end user, worded so I can test it by hand;
+   - what changes for the end user, worded so I can test it by hand, starting with the preconditions to set up (data, statuses, permissions);
    - a few code anchors, never the inventory of every function touched;
    - risks and open items outside scope, e.g. a backend guard another team owns.
 6. **Commit** to the current branch only if I explicitly asked. Otherwise, or if unsure, follow `suggest-commit`.
