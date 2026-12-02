@@ -72,7 +72,7 @@ A product requirements document: the why, the what, and how success is measured,
 _Avoid_: product spec, requirements doc
 
 **RFC**:
-A design proposal put up for discussion before a decision is made.
+A problem or a design proposal put up for discussion before a decision is made, often started as a problem statement and iterated toward a proposal.
 _Avoid_: design doc
 
 **ADR**:
