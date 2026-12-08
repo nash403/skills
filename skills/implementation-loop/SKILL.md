@@ -38,10 +38,11 @@ Principles for all feature-building workflows. Internalize before starting any w
    End by asking whether we're aligned. Build only after my yes. When I ask a question, answer only that.
 2. **Branch.** If you're on the default branch, create one following the project's naming convention; ask if there's none.
 3. **Build** following the project's documented coding standards (`CODING_STYLE.md`, `CONTRIBUTING.md`…) and `clean-code`, test-first at the seams agreed in step 1 with `tdd`, wherever it applies. Keep the checks green as you go, following `running-checks`.
-4. **Review** the work with `code-review`.
+4. **Review** the work with `code-review`. Its reports are for you, not me: fix the findings you judge relevant yourself, keeping the checks green, without asking me to pick.
 5. **Hand back** each commit or batch:
    - what changes for the end user, worded so I can test it by hand, starting with the preconditions to set up (data, statuses, permissions);
    - a few code anchors, never the inventory of every function touched;
+   - the main review findings you fixed, one line each;
    - risks and open items outside scope, e.g. a backend guard another team owns.
 6. **Commit** to the current branch only if I explicitly asked. Otherwise, or if unsure, follow `suggest-commit`.
 7. **Continue.** When items of the agreed split remain, offer to go on in this session or to write a handoff with `handoff` so a fresh session picks up the next item. The handoff carries the rest of the split, so that session can hand off the item after it too.
