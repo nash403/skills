@@ -246,20 +246,6 @@ function needsRebase({ base, vsBase }: GitSnapshot) {
   return Boolean(base && vsBase && vsBase.behind > 0)
 }
 
-// The same facts as the band, as plain text for the status line under the prompt.
-function statusText(git: GitSnapshot) {
-  const parts = [`${git.isLinkedWorktree ? '🌿' : '📁'} ${git.folder}`]
-
-  if (git.branch !== null) {
-    parts.push(`⎇ ${shorten(git.branch, 40)}${git.base ? ` → ${shorten(git.base, 24)}` : ''}`)
-    parts.push(requestText(git.request)?.text ?? '')
-    parts.push(git.isDetached ? '' : syncStatus(git.upstream).text)
-    parts.push(needsRebase(git) ? '⚠ rebase' : '')
-  }
-
-  return parts.filter(Boolean).join('  ')
-}
-
 // Keeps the repo (or the folder, outside git) of each file the agent edits, to show where it worked besides the session's folder.
 async function recordEditedDir($: EngineInterface, path: string) {
   const dir = path.replace(/\/[^/]*$/, '') || '/'
@@ -302,7 +288,6 @@ async function refresh($: EngineInterface, depth: Depth) {
     const previous = await read($, snapshot)
     const next = await readSnapshot($, depth, previous)
     await update($, snapshot, () => next)
-    $.ui.status(statusText(next))
   })()
 
   try {

@@ -43,7 +43,7 @@ const MAIN_UP_TO_DATE: Repo = {
 
 test('a stacked branch behind its base offers a cascading rebase', async ($, on) => {
   const submitted: string[] = []
-  const { statuses } = stubEngine(on, STACKED_BRANCH, submitted)
+  stubEngine(on, STACKED_BRANCH, submitted)
 
   await $.session.start({ cwd: '/work/app', surface: 'desktop', isInteractive: true })
 
@@ -55,7 +55,6 @@ test('a stacked branch behind its base offers a cascading rebase', async ($, on)
     expect(await ui.find({ type: 'Link' })).toMatchObject({ props: { href: 'https://gitlab.com/team/app/-/merge_requests/12' } })
     expect((await ui.find({ type: 'Text', text: /^↑$/ }))?.text).toBe('↑')
     expect(await ui.find({ type: 'Text', text: /behind/ })).toBeUndefined()
-    expect(statuses.at(-1)).toBe('🌿 app  ⎇ feat/child → feat/parent  PR #12  ↑  ⚠ rebase')
 
     await ui.press({ key: 'rebase' })
     await ui.unmount()
@@ -160,7 +159,6 @@ test('edits outside the session folder list their folders on click', async ($, o
 })
 
 function stubEngine(on: any, repo: Repo, submitted: string[]) {
-  const statuses: (string | undefined)[] = []
   const copies: string[] = []
   const toasts: string[] = []
   on('ui.copy', (_: unknown, e: { text: string }) => {
@@ -170,11 +168,6 @@ function stubEngine(on: any, repo: Repo, submitted: string[]) {
   })
   on('ui.toast', (_: unknown, e: { text: string }) => {
     toasts.push(e.text)
-
-    return { value: undefined }
-  })
-  on('ui.status', (_: unknown, e: { text: string | undefined }) => {
-    statuses.push(e.text)
 
     return { value: undefined }
   })
@@ -195,5 +188,5 @@ function stubEngine(on: any, repo: Repo, submitted: string[]) {
     return { text: e.text }
   })
 
-  return { statuses, copies, toasts }
+  return { copies, toasts }
 }
