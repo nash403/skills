@@ -51,6 +51,112 @@ Some skills point to others by name, so they work best installed together.
 
 ### 2. Bam - you're ready to go.
 
+## Skills
+
+Every skill in the set, by the phase of the work it serves.
+
+### Thinking
+
+Clarify, challenge and explore before deciding.
+
+- [grilling](skills/grilling/SKILL.md)
+- [grill-with-docs](skills/grill-with-docs/SKILL.md)
+- [bruce](skills/bruce/SKILL.md)
+- [just-tell-me](skills/just-tell-me/SKILL.md)
+- [frame-need](skills/frame-need/SKILL.md)
+- [wayfinder](skills/wayfinder/SKILL.md)
+- [research](skills/research/SKILL.md)
+- [prototyping](skills/prototyping/SKILL.md)
+- [to-questionnaire](skills/to-questionnaire/SKILL.md)
+- [zoom-out](skills/zoom-out/SKILL.md)
+
+### Specifying
+
+Turn a need into specs, tickets and decision records.
+
+- [writing-prd](skills/writing-prd/SKILL.md)
+- [writing-spec](skills/writing-spec/SKILL.md)
+- [writing-rfc](skills/writing-rfc/SKILL.md)
+- [writing-adr](skills/writing-adr/SKILL.md)
+- [to-spec](skills/to-spec/SKILL.md)
+- [to-tickets](skills/to-tickets/SKILL.md)
+- [to-ac-report](skills/to-ac-report/SKILL.md)
+- [ticket-conventions](skills/ticket-conventions/SKILL.md)
+- [tracking-local-tickets](skills/tracking-local-tickets/SKILL.md)
+- [challenging-ticket](skills/challenging-ticket/SKILL.md)
+
+### Building
+
+Write, fix and clean up code.
+
+- [implementation-loop](skills/implementation-loop/SKILL.md)
+- [iterate-feature](skills/iterate-feature/SKILL.md)
+- [auto-mode-orchestrator](skills/auto-mode-orchestrator/SKILL.md)
+- [tdd](skills/tdd/SKILL.md)
+- [diagnosing-bugs](skills/diagnosing-bugs/SKILL.md)
+- [clean-code](skills/clean-code/SKILL.md)
+- [designing-codebase](skills/designing-codebase/SKILL.md)
+- [improve-codebase-architecture](skills/improve-codebase-architecture/SKILL.md)
+- [sequencing-changes](skills/sequencing-changes/SKILL.md)
+- [running-checks](skills/running-checks/SKILL.md)
+- [bump-dependencies](skills/bump-dependencies/SKILL.md)
+- [deslop](skills/deslop/SKILL.md)
+- [cleanup-comments](skills/cleanup-comments/SKILL.md)
+
+### Reviewing
+
+Review code and handle the feedback on yours.
+
+- [code-review](skills/code-review/SKILL.md)
+- [pr-review](skills/pr-review/SKILL.md)
+- [review-handbook](skills/review-handbook/SKILL.md)
+- [addressing-feedback](skills/addressing-feedback/SKILL.md)
+- [writing-review-comments](skills/writing-review-comments/SKILL.md)
+
+### Shipping
+
+Commit, open, stack and merge.
+
+- [suggest-commit](skills/suggest-commit/SKILL.md)
+- [writing-git-changes-description](skills/writing-git-changes-description/SKILL.md)
+- [syncing-pr-description](skills/syncing-pr-description/SKILL.md)
+- [syncing-ticket-status](skills/syncing-ticket-status/SKILL.md)
+- [managing-pr-stacks](skills/managing-pr-stacks/SKILL.md)
+- [resolving-merge-conflicts](skills/resolving-merge-conflicts/SKILL.md)
+- [working-with-worktrees](skills/working-with-worktrees/SKILL.md)
+
+### Docs and context
+
+Keep docs, glossaries and project context findable.
+
+- [domain-modeling](skills/domain-modeling/SKILL.md)
+- [maintaining-docs](skills/maintaining-docs/SKILL.md)
+- [mapping-codebase](skills/mapping-codebase/SKILL.md)
+- [mapping-doc-ownership](skills/mapping-doc-ownership/SKILL.md)
+- [placing-produced-documents](skills/placing-produced-documents/SKILL.md)
+- [setup-personal-context](skills/setup-personal-context/SKILL.md)
+- [using-personal-context](skills/using-personal-context/SKILL.md)
+- [setup-home-repo](skills/setup-home-repo/SKILL.md)
+
+### Style
+
+Change how the agent answers.
+
+- [tldr](skills/tldr/SKILL.md)
+- [bro](skills/bro/SKILL.md)
+- [noobify](skills/noobify/SKILL.md)
+- [unslop](skills/unslop/SKILL.md)
+
+### Session
+
+Manage the session itself.
+
+- [handoff](skills/handoff/SKILL.md)
+- [spawn-session](skills/spawn-session/SKILL.md)
+- [retro](skills/retro/SKILL.md)
+- [post-mortem-this-session](skills/post-mortem-this-session/SKILL.md)
+- [wizard](skills/wizard/SKILL.md)
+
 ## Recommended skills
 
 Skills I recommend, maintained by their authors, and aren't part of this set. I use them regularly. Install each one on its own.

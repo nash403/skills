@@ -13,6 +13,12 @@ Skills are flat: one `skills/<name>/SKILL.md` per skill, with `name` (matching t
 
 Run `pnpm test:hooks` after touching either kind: it runs every `test.sh`, then `claude plugin test .`.
 
+## README skill index
+
+The README's `## Skills` section lists every skill, grouped by phase (Thinking, Specifying, Building, Reviewing, Shipping, Docs and context, Style, Session), each name linking to its `SKILL.md`. The folders stay flat: the groups live only there.
+
+Update that section whenever you add, remove or rename a skill folder: add the link under the right phase, or drop or rename it. Changing a skill so it fits another phase moves its link too. A draft skill that is still untracked stays out of the README until it is published.
+
 ## Published means committed
 
 Anything committed under `skills/` is public and installable. Skills that are still drafts stay untracked in the working copy. Never stage or commit a skill folder unless the user asks for that skill specifically, and never use `git add .` or `git add skills/`.
