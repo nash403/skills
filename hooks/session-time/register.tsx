@@ -99,7 +99,7 @@ function percentOf(ms: number, total: number) {
   return `${Math.round((ms / total) * 100)}%`
 }
 
-// One quiet line, the total and the idle share; a click unfolds the gauge and each slice under it.
+// One quiet line, the total and the share the agent spent working, subagents included; a click unfolds the gauge and each slice under it.
 export async function drawSessionTime($: EngineInterface, e: RenderInput<'AbovePrompt'>) {
   const time = await read($, sessionTime)
 
@@ -112,7 +112,7 @@ export async function drawSessionTime($: EngineInterface, e: RenderInput<'AboveP
   const isOpen = await read($, isSessionTimeOpen)
   const summary = (
     <Button key="session-time" plain dimColor={!isOpen} onPress={() => void update($, isSessionTimeOpen, open => !open)}>
-      {isOpen ? '▾' : '▸'} ⏱ {formatDuration(total)} · idle {percentOf(time.ms.idle, total)}
+      {isOpen ? '▾' : '▸'} ⏱ {formatDuration(total)} · working {percentOf(time.ms.work + time.ms.agents, total)}
     </Button>
   )
 

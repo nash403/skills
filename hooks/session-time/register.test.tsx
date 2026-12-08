@@ -33,19 +33,19 @@ const CONTENT = [
   '{"type":"assistant","timest',
 ].join('')
 
-test('a line with the total and the idle share unfolds into each slice taken', async ($, on) => {
+test('a line with the total and the working share unfolds into each slice taken', async ($, on) => {
   const reads = stubEngine(on, CONTENT)
 
   await $.session.start({ cwd: '/work/app', surface: 'terminal', isInteractive: true })
 
   const ui = await $.ui.mount(BAND)
 
-  expect((await ui.find({ key: 'session-time' }))?.text).toBe('▸ ⏱ 31m · idle 65%')
+  expect((await ui.find({ key: 'session-time' }))?.text).toBe('▸ ⏱ 31m · working 35%')
   expect(await ui.find({ type: 'Text', text: /■ agent/ })).toBeUndefined()
 
   await ui.press({ key: 'session-time' })
 
-  expect((await ui.find({ key: 'session-time' }))?.text).toBe('▾ ⏱ 31m · idle 65%')
+  expect((await ui.find({ key: 'session-time' }))?.text).toBe('▾ ⏱ 31m · working 35%')
   expect((await ui.find({ type: 'Text', text: /■ agent/ }))?.text).toBe('■ agent 11m 35%')
   expect((await ui.find({ type: 'Text', text: /■ idle/ }))?.text).toBe('■ idle 20m 65%')
   expect(await ui.find({ type: 'Text', text: /subagents/ })).toBeUndefined()
