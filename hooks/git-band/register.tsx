@@ -198,7 +198,7 @@ function shorten(name: string, max: number) {
 
 function syncStatus(upstream: Divergence | null): { text: string; color: Color } {
   if (upstream === null) {
-    return { text: 'not pushed', color: 'warning' }
+    return { text: '⌂', color: 'warning' }
   }
 
   const { ahead, behind } = upstream
@@ -367,7 +367,6 @@ export async function drawGitBand($: EngineInterface, e: RenderInput<'AbovePromp
           <Button
             key="new-pr"
             label="New PR"
-            hotkey="p"
             onPress={() => void $.prompt.submit({ text: newRequestPrompt(git), asUser: true })}
           />
         )}
@@ -375,7 +374,6 @@ export async function drawGitBand($: EngineInterface, e: RenderInput<'AbovePromp
           <Button
             key="rebase"
             label="Rebase"
-            hotkey="r"
             variant="primary"
             onPress={() => void $.prompt.submit({ text: rebasePrompt(git), asUser: true })}
           />
