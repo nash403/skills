@@ -92,6 +92,8 @@ Write, fix and clean up code.
 - [implementation-loop](skills/implementation-loop/SKILL.md)
 - [iterate-feature](skills/iterate-feature/SKILL.md)
 - [auto-mode-orchestrator](skills/auto-mode-orchestrator/SKILL.md)
+- [full-build](skills/full-build/SKILL.md)
+- [full-stop](skills/full-stop/SKILL.md)
 - [tdd](skills/tdd/SKILL.md)
 - [diagnosing-bugs](skills/diagnosing-bugs/SKILL.md)
 - [clean-code](skills/clean-code/SKILL.md)
