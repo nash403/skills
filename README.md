@@ -53,7 +53,7 @@ Some skills point to others by name, so they work best installed together.
 
 ## Skills
 
-Every skill in the set, by the phase of the work it serves.
+Every skill in the set.
 
 ### Thinking
 
